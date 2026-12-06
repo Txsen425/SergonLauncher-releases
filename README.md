@@ -3,8 +3,8 @@
   <h1>Sergon Launcher</h1>
   <p><b>Launcher moderno de Minecraft para Windows — Rápido, modular y personalizable.</b></p>
   <p>
-    <a href="https://github.com/Txsen425/SergonLauncher-releases/releases/latest/download/Sergon-Launcher-Setup-2.5.0.exe">
-      <img src="https://img.shields.io/badge/Descargar_Instalador-v2.5.0_(.exe)-7C3AED?style=for-the-badge" alt="Descargar Sergon Launcher" />
+    <a href="https://github.com/Txsen425/SergonLauncher-releases/releases/latest/download/Sergon-Launcher-Setup-2.6.0.exe">
+      <img src="https://img.shields.io/badge/Descargar_Instalador-v2.6.0_(.exe)-7C3AED?style=for-the-badge" alt="Descargar Sergon Launcher" />
     </a>
     <a href="https://github.com/Txsen425/SergonLauncher-releases/releases/latest">
       <img src="https://img.shields.io/github/v/release/Txsen425/SergonLauncher-releases?label=Release&style=for-the-badge&color=10B981" alt="Ultima Release" />
@@ -18,7 +18,7 @@
 ## 📥 Descarga e Instalación (Windows)
 
 1. Haz clic en el botón **Descargar Instalador** arriba (o entra a [**Releases**](https://github.com/Txsen425/SergonLauncher-releases/releases/latest)).
-2. Ejecuta **`Sergon-Launcher-Setup-2.5.0.exe`**.
+2. Ejecuta **`Sergon-Launcher-Setup-2.6.0.exe`**.
 3. ¡Listo! Las próximas actualizaciones se descargarán automáticamente desde el propio launcher.
 
 ## 🌟 Características de Sergon Launcher
